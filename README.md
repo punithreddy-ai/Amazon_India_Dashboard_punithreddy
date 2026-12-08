@@ -212,7 +212,6 @@ The workbook `Amazon_India_Dashboard.xlsx` has three sheets.
 ```
 amazon-india-dashboard/
 ├── Amazon_India_Dashboard.xlsx      # The dashboard (open this)
-├── build.py                         # Script that builds the dashboard from the data
 ├── README.md                        # This file
 └── data/
     ├── Amazon_Sales_Data_India.xlsx # Original sales data (10,000 orders)
@@ -221,17 +220,6 @@ amazon-india-dashboard/
 
 ---
 
-## 12. Rebuild the Dashboard (optional)
-
-```bash
-pip install pandas openpyxl
-python build.py
-```
-
-Then open `Amazon_India_Dashboard.xlsx` in Excel, and the formulas will calculate.
-
----
-
-## 13. Conclusion
+## 12. Conclusion
 
 The dashboard turns 10,000 rows of raw data into one clear page. In a few seconds, the manager can see that the business is profitable and growing, that Electronics & Mobiles leads, that returns and cancellations cost about 10% of sales, and that Maharashtra, Karnataka and Delhi are the key markets. This supports faster and better business decisions.
