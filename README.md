@@ -203,7 +203,6 @@ The workbook `Amazon_India_Dashboard.xlsx` has three sheets.
 ## 10. Tools Used
 
 - **Microsoft Excel:** dashboard, formulas, charts, dropdown filters
-- **Python (pandas, openpyxl):** to check the data and build the workbook
 
 ---
 
